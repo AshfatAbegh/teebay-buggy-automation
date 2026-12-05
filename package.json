@@ -6,6 +6,7 @@
   "scripts": {
     "test": "playwright test",
     "test:headed": "playwright test --headed",
+    "test:demo": "SLOWMO=400 playwright test --headed",
     "test:report": "playwright show-report",
     "test:bugs": "playwright test tests/specs/knownBugs.spec.js"
   },
